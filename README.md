@@ -17,6 +17,10 @@ Want a full review of the contracts you use? See the published pricing at
 https://nexustrinity.io/services. The free web version is at
 https://nexustrinity.io/check.
 
+Need sanctions screening for a wallet or counterparty? Free OFAC and UK checks
+are at https://nexustrinity.io/screen and https://nexustrinity.io/sanctions-check.
+The same screening is available by API: https://nexustrinity.io/api-docs.
+
 See docs/products.md for the services and their published prices.
 
 Run the tests with `python3 -m unittest test_scan -v`.
