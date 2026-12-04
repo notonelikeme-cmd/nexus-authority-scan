@@ -19,6 +19,10 @@ KEYWORDS = {"public", "external", "internal", "private", "view", "pure", "payabl
 
 
 def fetch(chain, address):
+    if not re.fullmatch(r"\d{1,6}", chain):
+        raise ValueError("chain must be a numeric chain id")
+    if not re.fullmatch(r"0x[0-9a-fA-F]{40}", address):
+        raise ValueError("address must be a 0x-prefixed 20-byte hex string")
     url = SOURCIFY.format(chain=chain, address=address)
     with urllib.request.urlopen(url, timeout=30) as resp:
         return json.loads(resp.read())
