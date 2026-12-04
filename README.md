@@ -23,6 +23,10 @@ The same screening is available by API: https://nexustrinity.io/api-docs.
 
 See docs/products.md for the services and their published prices.
 
+New to the output? Read docs/how-to-read-the-output.md.
+
+Built by Nexus Trinity, an independent smart-contract security practice (https://nexustrinity.io).
+
 Run the tests with `python3 -m unittest test_scan -v`.
 
 MIT licence.
